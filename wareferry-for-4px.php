@@ -4,7 +4,7 @@
  * Plugin Name:          Wareferry for 4PX
  * Plugin URI:           https://davefx.com/
  * Description:          Send WooCommerce orders to your 4PX fulfilment warehouse and track them until delivery. Not affiliated with or endorsed by 4PX.
- * Version:              0.1.2
+ * Version:              0.1.3
  * Requires at least:    7.0
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -44,7 +44,7 @@ defined( 'ABSPATH' ) || exit;
 if ( function_exists( 'wf4px_fs' ) ) {
     wf4px_fs()->set_basename( false, __FILE__ );
 } else {
-    define( 'WF4PX_VERSION', '0.1.2' );
+    define( 'WF4PX_VERSION', '0.1.3' );
     define( 'WF4PX_PLUGIN_FILE', __FILE__ );
     define( 'WF4PX_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
     define( 'WF4PX_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
