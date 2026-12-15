@@ -100,7 +100,7 @@ Only what is needed to ship an order that goes to the warehouse: the recipient's
 * Pro stock sync: orders cancelled at the warehouse while still open in the store count as pending; refunded units do not.
 * Pro stock sync: the stock is moved by the difference, so a sale made while the sync runs is not given back; products are saved only when their batches change; only one run at a time, and a run that reads too slowly writes nothing.
 * Stock checks by SKU read every page of the answer, not only the first.
-* The styles of the "More plugins" list are loaded with wp_add_inline_style() instead of a <style> tag.
+* The styles of the "More plugins" list are loaded with wp_add_inline_style() instead of a style tag.
 
 = 0.1.1 =
 * Optional "Order reference prefix" setting: goes before the order number in the reference sent to the warehouse, so stores that share one warehouse account, or a reinstalled store numbering again, do not have orders rejected as duplicates.
